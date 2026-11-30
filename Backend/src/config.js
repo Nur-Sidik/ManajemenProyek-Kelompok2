@@ -37,6 +37,7 @@ export const config = {
     user: process.env.DB_USER || 'root',
     password: process.env.DB_PASSWORD ?? '',
     database: process.env.DB_NAME || 'savesmart_ai',
+    ssl: process.env.DB_SSL === 'true',
   },
 
   migrationsDir:
